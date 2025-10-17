@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luxury Watch Landing Page</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #141E30, #243B55);
+      color: white;
+      text-align: center;
+    }
+
+    header {
+      background-color: rgba(0, 0, 0, 0.4);
+      padding: 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    .hero-section {
+      padding: 60px 20px;
+    }
+
+    .hero-section img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-section h2 {
+      font-size: 2rem;
+      margin: 20px 0 10px;
+    }
+
+    .hero-section p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+
+    .buy-btn {
+      background-color: #ff9900;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .buy-btn:hover {
+      background-color: #ffb84d;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 15px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EliteTime – Luxury Watches</h1>
+  </header>
+
+  <section class="hero-section">
+    <img src="https://images.unsplash.com/photo-1518544801958-efcbf8a7ec10" alt="Luxury Watch">
+    <h2>Timeless Elegance for Modern Professionals</h2>
+    <p>Discover our handcrafted collection of luxury watches, made with precision and passion.</p>
+    <button class="buy-btn" onclick="buyNow()">Buy Now</button>
+  </section>
+
+  <footer>
+    <p>© 2025 EliteTime. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function buyNow() {
+      alert("Thank you for your interest! Redirecting you to the checkout page...");
+      // Here you can redirect to a checkout page if needed
+      // window.location.href = "checkout.html";
+    }
+  </script>
+
+</body>
+</html>
